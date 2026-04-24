@@ -1,0 +1,12 @@
+{
+  "name": "rabbitmq-consumer",
+  "version": "1.0.0",
+  "description": "Consumer de mensajes de pago desde RabbitMQ usando amqplib",
+  "main": "consumer.js",
+  "scripts": {
+    "start": "node consumer.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.5"
+  }
+}
